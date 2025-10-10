@@ -1,4 +1,6 @@
 # chai0136_9103_tut
+## week 8 quiz
+
 ## Imaging Technique Inspiration
 
 My inspiration is **Ryoji Ikeda’s _data-verse_** — a large-scale audiovisual installation that combines minimalist visuals with precisely synchronized electronic sound. I admire how he uses simple data forms and geometric imagery to create a complex, immersive sensory experience. I’d like to incorporate his approach to **precision, rhythm, and abstraction** in my project to evoke a similar sense of scale and harmony. This technique is beneficial as it can elevate the experience of the original artwork and create a profound visual and emotional impact.  
